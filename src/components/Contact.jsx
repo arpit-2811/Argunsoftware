@@ -29,8 +29,8 @@ export default function Contact() {
             <div className="space-y-4 pt-2 text-sm text-charcoal">
               <div>
                 <div className="text-xs font-semibold uppercase tracking-wider text-mutedGrey">Phone / WhatsApp</div>
-                <a href="tel:7091276451" className="font-bold text-navy hover:text-electric transition-colors text-base">
-                  +91 70912 76451
+                <a href="tel:9189228915" className="font-bold text-navy hover:text-electric transition-colors text-base">
+                  +91 91892 28915
                 </a>
               </div>
 
@@ -43,7 +43,7 @@ export default function Contact() {
 
               <div className="pt-2">
                 <a
-                  href="https://wa.me/917091276451?text=Hi%20Argun%20Software%20Solutions,%20I%20would%20like%20to%20inquire%20about%20your%20software."
+                  href="https://wa.me/919189228915?text=Hi%20Argun%20Software%20Solutions,%20I%20would%20like%20to%20inquire%20about%20your%20software."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-xs font-semibold text-electric hover:underline"

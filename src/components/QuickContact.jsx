@@ -2,7 +2,7 @@ import React from 'react';
 import { Phone } from 'lucide-react';
 
 export default function QuickContact() {
-  const phone = '917091276451';
+  const phone = '919189228915';
   const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent('Hi Argun Software Solutions, I would like to inquire about your software products & services.')}`;
 
   return (
@@ -10,10 +10,10 @@ export default function QuickContact() {
       
       {/* Direct Call Button */}
       <a
-        href="tel:7091276451"
-        aria-label="Call +91 70912 76451"
+        href="tel:9189228915"
+        aria-label="Call +91 91892 28915"
         className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-electric to-navy hover:from-blue-600 hover:to-navy text-white rounded-full flex items-center justify-center shadow-lg shadow-blue-900/30 hover:scale-110 transition-all duration-300 relative"
-        title="Call: +91 70912 76451"
+        title="Call: +91 91892 28915"
       >
         <Phone className="w-5 h-5 sm:w-6 sm:h-6" />
       </a>

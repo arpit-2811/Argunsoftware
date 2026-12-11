@@ -4,7 +4,7 @@ import { MessageSquare, X } from 'lucide-react';
 export default function WhatsAppButton() {
   const [showTooltip, setShowTooltip] = useState(true);
 
-  const phone = '917091276451';
+  const phone = '919189228915';
   const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent('Hi Argun Software Solutions, I would like to inquire about your software products & services.')}`;
 
   return (

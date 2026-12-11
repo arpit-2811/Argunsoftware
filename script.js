@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
       waMessage += `📍 *Page:* ${pageTitle}\n`;
       waMessage += `🔗 *URL:* ${window.location.href}`;
 
-      const waUrl = `https://wa.me/917091276451?text=${encodeURIComponent(waMessage)}`;
+      const waUrl = `https://wa.me/919189228915?text=${encodeURIComponent(waMessage)}`;
 
       // Attempt to open WhatsApp directly
       try {
