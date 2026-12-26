@@ -17,7 +17,7 @@
 
 ---
 
-## Flagship Software Products (4 Commercial Systems)
+## Flagship Software Products (5 Commercial Systems)
 
 ### 1. Argun Billing Software
 - **Canonical URL**: https://argunsoftware.com/billing-software.html
@@ -68,8 +68,21 @@
   - Centralized client database storing GSTIN, PAN, TAN, Digital Signature (DSC) expiry, and MCA details.
   - WhatsApp-integrated client document request workflow for monthly bills, bank statements, and TDS certificates.
   - Article clerk and audit staff task allocation, timesheets, and filing status tracking.
-  - Statutory compliance calendar (GST, Income Tax, ROC, TDS, Tax Audit) with deadline tracking.
+  - Compliance calendar (GST, Income Tax, ROC, TDS, Tax Audit) with deadline tracking.
   - Retainer and professional fee invoicing with client outstanding dues ledger.
+
+### 5. SeatFlow — Smart Multi-Tenant Library Management System
+- **Canonical URL**: https://argunsoftware.com/library-management-system.html
+- **Product Category**: Cloud-Based Multi-Tenant Study Library & Reading Room Management SaaS.
+- **Built With**: Next.js (TypeScript), Tailwind CSS, Firebase Auth, Cloud Firestore, Firebase Admin SDK, Progressive Web App (PWA).
+- **Target Sectors**: Self-study libraries, reading rooms, competitive exam coaching study halls, and multi-branch library operators.
+- **Core Capabilities**:
+  - **Real-Time Visual Seat Map**: Color-coded status across AC/Non-AC halls (Vacant, Occupied, Fee Expiring, Reserved, Maintenance) with zero double-booking.
+  - **Complete Student Directory & Fees**: Validated contact numbers, exam/course tags, masked ID proof details, Cash/UPI fee payment receipts, overdue tracking, and CSV exports.
+  - **Walk-In Enquiry CRM**: Log visitors alongside live vacant seat preview, follow-up dates, 1-click WhatsApp updates, and direct enquiry-to-admission conversion.
+  - **Frictionless Student Onboarding & Logins**: Auto-generated Login IDs and temporary passwords (no personal email inbox required) with individual or bulk WhatsApp sharing.
+  - **Installable Student PWA with GPS Attendance**: Server-side GPS coordinate & radius verification for mobile check-in/out with manual admin desk fallback.
+  - **Announcements, Halls, Seat Generator & Multi-Tenant SaaS**: Broadcast notices, quick WhatsApp attendance reminders, bulk numbered seat generator, owner/staff roles, and Super Admin multi-library tenant isolation via Firebase Auth custom claims and Firestore security rules.
 
 ---
 

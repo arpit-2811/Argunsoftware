@@ -592,6 +592,28 @@ function generateCityHTML(city) {
                   "availability": "https://schema.org/InStock"
                 }
               }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "SeatFlow — Library Management System",
+                "url": "https://argunsoftware.com/library-management-system.html",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web-based Cloud SaaS, Mobile PWA",
+                "aggregateRating": {
+                  "@type": "AggregateRating",
+                  "ratingValue": "4.9",
+                  "bestRating": "5",
+                  "ratingCount": "52"
+                },
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "INR",
+                  "availability": "https://schema.org/InStock"
+                }
+              }
             }
           ]
         },
@@ -661,7 +683,7 @@ function generateCityHTML(city) {
             "name": "What software products does Argun Software offer in ${shortCity}?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Argun Software Solutions offers four specialized products: Argun Billing Software (with AI voice billing, virtual AI accountant, and specialized retail, wholesale, pharmacy & jewellery modules), Argun Garage Management Software for auto workshops and insurance bodyshops, Argun Loan Management System for lenders and micro-finance societies, and Argun CA Firm Management System for Chartered Accountants, along with custom website development."
+              "text": "Argun Software Solutions offers five specialized products: Argun Billing Software (with AI voice billing, virtual AI accountant, and specialized retail, wholesale, pharmacy & jewellery modules), Argun Garage Management Software for auto workshops and insurance bodyshops, Argun Loan Management System for lenders and micro-finance societies, Argun CA Firm Management System for Chartered Accountants, and SeatFlow — Smart Multi-Tenant Library Management System for study libraries and reading rooms, along with custom website development."
             }
           },
           {
@@ -753,7 +775,7 @@ function generateCityHTML(city) {
           <div class="stat-label">Businesses Automated</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number">4</div>
+          <div class="stat-number">5</div>
           <div class="stat-label">Flagship Software Products</div>
         </div>
         <div class="stat-item">
@@ -897,6 +919,43 @@ function generateCityHTML(city) {
           </div>
           <div class="card-action pt-4 border-t border-slate-100" style="margin-top: 1.5rem;">
             <a href="ca-firm-management-system.html" class="product-page-link">Explore CA Software →</a>
+          </div>
+        </div>
+
+        <!-- Product 5: SeatFlow Library Management System -->
+        <div class="card product-card product-card-wide">
+          <div class="product-wide-grid">
+            <div>
+              <span class="product-launch-badge">✨ New Launch • Multi-Tenant SaaS</span>
+              <div class="card-icon" style="margin-bottom: 0.75rem;">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" fill="none">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                  <line x1="9" y1="7" x2="16" y2="7"></line>
+                  <line x1="9" y1="11" x2="16" y2="11"></line>
+                </svg>
+              </div>
+              <h3 class="card-title" style="font-size: 1.25rem;">SeatFlow — Library Management System</h3>
+              <p class="card-desc" style="margin-bottom: 0.75rem; font-weight: 600; color: var(--color-navy);">
+                Smart Multi-Tenant Management Software for Study Libraries in ${shortCity}. Track every seat, student, enquiry, fee, and GPS-verified attendance in real time.
+              </p>
+              <p class="card-desc" style="margin-bottom: 1rem;">
+                Built for modern self-study libraries and reading rooms, replacing paper registers with a live visual seat map, 1-click walk-in enquiry conversion, student login onboarding, and an installable student PWA for GPS-verified attendance.
+              </p>
+              <div class="card-action pt-4 border-t border-slate-100" style="margin-top: 1.25rem;">
+                <a href="library-management-system.html" class="product-page-link">Explore SeatFlow Library Software →</a>
+              </div>
+            </div>
+            <div>
+              <ul class="bullet-list" style="border-top: 1px solid #E2E8F0; padding-top: 0.875rem; gap: 0.6rem;">
+                <li><span><strong>Live Seat Vacancy Map</strong> — Instant color-coded view for walk-in enquiries</span></li>
+                <li><span><strong>1-Click Enquiry to Admission</strong> — Faster onboarding with zero double-booking</span></li>
+                <li><span><strong>GPS-Verified Attendance PWA</strong> — Server-side radius check, no extra hardware</span></li>
+                <li><span><strong>Auto Login ID &amp; Temp Passwords</strong> — Bulk copy &amp; WhatsApp share</span></li>
+                <li><span><strong>Fee &amp; Due Date Tracking</strong> — Cash/UPI logs, overdue alerts &amp; CSV exports</span></li>
+                <li><span><strong>Multi-Tenant Ready</strong> — Manage multiple libraries securely from one Super Admin panel</span></li>
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -1133,6 +1192,7 @@ function generateCityHTML(city) {
 
         <div class="footer-nav">
           <div class="footer-heading">Software Products</div>
+          <a href="library-management-system.html">Library Management System (SeatFlow)</a>
           <a href="billing-software.html">GST Billing Software</a>
           <a href="garage-management-software.html">Garage Management Software</a>
           <a href="loan-management-system.html">Loan Management System</a>

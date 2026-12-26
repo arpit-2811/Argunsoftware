@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>SeatFlow — Smart Multi-Tenant Library Management System | Argun Software Solutions</title>
+  <meta name="title" content="SeatFlow — Smart Multi-Tenant Library Management System | Argun Software Solutions">
+  <meta name="description" content="SeatFlow is a cloud-based, multi-tenant Library Management System (SaaS) for study libraries and reading rooms. Track every seat, student, enquiry, fee, and GPS-verified attendance in real time.">
+  <meta name="keywords" content="SeatFlow, Library Management System, Study Library Software India, Reading Room Seat Management Software, Multi-Tenant Library SaaS, GPS Attendance Library PWA, Self Study Library Software Gopalganj Bihar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://argunsoftware.com/library-management-system.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://argunsoftware.com/library-management-system.html">
+  <meta property="og:title" content="SeatFlow — Smart Multi-Tenant Management Software for Study Libraries">
+  <meta property="og:description" content="Track every seat, student, enquiry, fee, and GPS-verified attendance in real time from one clean dashboard.">
+  <meta property="og:image" content="https://argunsoftware.com/argunlogo.jpeg">
+  <meta property="og:site_name" content="Argun Software Solutions">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://argunsoftware.com/library-management-system.html">
+  <meta name="twitter:title" content="SeatFlow — Smart Multi-Tenant Library Management System">
+  <meta name="twitter:description" content="Live visual seat map, walk-in enquiry CRM, fee tracking, and GPS-verified student attendance PWA for modern self-study libraries.">
+  <meta name="twitter:image" content="https://argunsoftware.com/argunlogo.jpeg">
+
+  <!-- Knowledge Graph & SoftwareApplication Entity Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://argunsoftware.com/library-management-system.html#software",
+        "name": "SeatFlow — Library Management System",
+        "alternateName": ["SeatFlow", "Argun Library Management System", "SeatFlow Study Library SaaS"],
+        "operatingSystem": "Web-Based Cloud SaaS, Progressive Web App (PWA — Android & iOS)",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Study Library, Reading Room & Multi-Tenant Seat Management SaaS",
+        "description": "Cloud-based, multi-tenant Library Management System (SaaS) built specifically for modern self-study libraries and reading rooms. Features a real-time visual seat map, walk-in enquiry CRM, student login onboarding, fee & due-date tracking, and an installable student PWA with server-side GPS attendance verification.",
+        "url": "https://argunsoftware.com/library-management-system.html",
+        "image": "https://argunsoftware.com/argunlogo.jpeg",
+        "featureList": [
+          "Real-Time Visual Seat Map across AC & Non-AC Halls (Vacant, Occupied, Fee Expiring, Reserved, Maintenance)",
+          "1-Click Walk-In Enquiry to Admission Conversion with Zero Double-Booking",
+          "Complete Student Directory, Masked ID Proof Records, Cash/UPI Fee Receipts & CSV Exports",
+          "Auto-Generated Student Login IDs & Temporary Passwords with Bulk Copy & WhatsApp Share",
+          "Installable Student Mobile PWA with Server-Side GPS Radius Attendance Verification",
+          "Broadcast Announcements & Quick WhatsApp Attendance Reminders",
+          "Halls, Automated Seat Generator & Owner/Reception Staff Role Access",
+          "True Multi-Tenant SaaS Super Admin Panel with Firebase Auth Custom Claims & Firestore Isolation"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "ratingCount": "52"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock",
+          "description": "Free Live Walkthrough, Library Onboarding & Multi-Tenant SaaS Demo",
+          "seller": {
+            "@id": "https://argunsoftware.com/#organization"
+          }
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://argunsoftware.com/#organization",
+          "name": "Argun Software Solutions",
+          "url": "https://argunsoftware.com/",
+          "telephone": "+91-9189228915"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://argunsoftware.com/library-management-system.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://argunsoftware.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "SeatFlow Library Management System",
+            "item": "https://argunsoftware.com/library-management-system.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0B1F44">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=2.1">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo-link" aria-label="Argun Software Solutions">
+        <img src="argun-logo.png" alt="Argun Software Solutions" width="170" height="42" fetchpriority="high" decoding="async" class="brand-logo-img">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#products" class="active">Products</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <!-- Action Button -->
+      <div class="header-action">
+        <a href="#contact-section" class="btn btn-primary">Book Free Demo</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="index.html#home" class="mobile-nav-link">Home</a>
+      <a href="index.html#products" class="mobile-nav-link">Products</a>
+      <a href="index.html#services" class="mobile-nav-link">Services</a>
+      <a href="index.html#about" class="mobile-nav-link">About</a>
+      <a href="index.html#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- Product Breadcrumb -->
+  <div class="product-breadcrumb-bar">
+    <div class="container flex items-center gap-2 text-xs text-muted">
+      <a href="index.html" class="hover:text-electric">Home</a>
+      <span>/</span>
+      <a href="index.html#products" class="hover:text-electric">Products</a>
+      <span>/</span>
+      <span class="text-navy font-semibold">SeatFlow — Library Management System</span>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section text-left" style="padding: 4rem 0 4.5rem; background-color: #F9FAFB;">
+    <div class="container" style="max-width: 920px; margin: 0;">
+      <span style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 700; color: #1E63D6; background: #EEF2FF; border: 1px solid #C7D2FE; padding: 0.35rem 0.75rem; border-radius: 9999px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">
+        NEW LAUNCH • MULTI-TENANT STUDY LIBRARY SAAS
+      </span>
+      <h1 class="hero-headline" style="font-size: 2.5rem; text-align: left; line-height: 1.2;">
+        SeatFlow — Smart Multi-Tenant Management Software for Study Libraries.
+      </h1>
+      <p class="hero-subheadline" style="text-align: left; max-width: 100%; margin-top: 0.75rem; font-size: 1.0625rem; color: #4B5563;">
+        Track every seat, student, enquiry, fee, and GPS-verified attendance in real time from one clean dashboard.
+      </p>
+      <div class="hero-cta-wrapper" style="margin-top: 1.75rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="#contact-section" class="btn btn-primary">Book a Free Demo</a>
+        <a href="https://wa.me/919189228915?text=Hi%20Argun%20Software,%20I%20want%20to%20know%20more%20about%20SeatFlow%20Library%20Management%20System." 
+           target="_blank" rel="noopener noreferrer" class="btn btn-outline-whatsapp">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges Strip -->
+  <section class="trust-row-section">
+    <div class="container">
+      <div class="trust-row">
+        <span>Live Visual Seat Vacancy Map</span>
+        <span class="dot">•</span>
+        <span>1-Click Enquiry to Admission</span>
+        <span class="dot">•</span>
+        <span>GPS-Verified Attendance PWA</span>
+        <span class="dot">•</span>
+        <span>WhatsApp Student Onboarding</span>
+        <span class="dot">•</span>
+        <span>True Multi-Tenant SaaS Isolation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview Section -->
+  <section class="section" style="background-color: #FFFFFF; padding: 4rem 0;">
+    <div class="container container-narrow">
+      <h2 class="section-title">Overview</h2>
+      <p class="about-text" style="font-size: 1rem; margin-top: 0.75rem;">
+        Running a busy study library means juggling seat availability, walk-in enquiries, student records, monthly fee renewals, and daily attendance—often across disconnected registers and WhatsApp chats. <strong>SeatFlow</strong> brings every daily desk operation into one fast, real-time web application built for both individual library owners and SaaS operators managing multiple libraries.
+      </p>
+      <p class="about-subtext" style="font-size: 0.9375rem; margin-top: 0.875rem; color: #4B5563;">
+        SeatFlow is a cloud-based, multi-tenant Library Management System (SaaS) built specifically for modern self-study libraries and reading rooms. It replaces paper registers and spreadsheets with a live visual seat map, instant walk-in enquiry conversion, student credential management, fee tracking, and an installable mobile PWA for location-verified attendance. Multiple libraries can be onboarded and managed securely on one platform with complete data isolation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Compact Highlights Feature Grid -->
+  <section class="section" style="background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%); border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; padding: 4rem 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 2.25rem;">
+        <h2 class="section-title">Why Libraries Switch to SeatFlow</h2>
+        <p class="section-desc">Built to speed up front-desk admissions, eliminate double-booking, and verify attendance without biometric hardware.</p>
+      </div>
+
+      <div class="highlight-grid-3">
+        <div class="card">
+          <div class="card-icon">🗺️</div>
+          <h3 class="card-title">Live Seat Vacancy Map</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Instant color-coded view across every AC &amp; Non-AC hall for fast walk-in enquiries and zero double-booking.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3 class="card-title">1-Click Enquiry to Admission</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Log visitors with vacant seat previews, schedule follow-ups, and convert enquiries directly into admissions.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📍</div>
+          <h3 class="card-title">GPS-Verified Attendance PWA</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Installable student mobile app with server-side GPS radius verification—no extra biometric hardware required.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🔑</div>
+          <h3 class="card-title">Auto Login ID &amp; Temp Passwords</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Generate student accounts with bulk copy &amp; WhatsApp share; temporary credentials wipe once the student updates.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧾</div>
+          <h3 class="card-title">Fee &amp; Due Date Tracking</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Record Cash/UPI payment logs with receipts, spot expiring or overdue accounts, and export clean CSV reports.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🏢</div>
+          <h3 class="card-title">Multi-Tenant Ready</h3>
+          <p class="card-desc" style="margin-bottom: 0;">Onboard and manage multiple study libraries securely with seat-limit plans from one dedicated Super Admin panel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Key Features Breakdown -->
+  <section class="section" style="background-color: #F9FAFB;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 2.5rem;">
+        <h2 class="section-title">Key Features &amp; Modules</h2>
+        <p class="section-desc">Everything needed to run single or multi-branch self-study libraries smoothly.</p>
+      </div>
+
+      <div class="grid grid-2" style="gap: 1.5rem;">
+
+        <div class="card">
+          <h3 class="card-title">1. Real-Time Visual Seat Map</h3>
+          <p class="card-desc">View every hall (AC/Non-AC) and seat at a glance with live color-coded status—Vacant, Occupied, Fee Expiring, Reserved, and Maintenance. Answer walk-in enquiries in seconds and assign, move, or vacate seats safely with zero double-booking.</p>
+          <ul class="bullet-list">
+            <li>Live color-coded 5-state seat availability grid</li>
+            <li>Separate views for AC &amp; Non-AC reading halls</li>
+            <li>Safe seat assignment, transfer &amp; release controls</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">2. Complete Student Directory &amp; Fees</h3>
+          <p class="card-desc">Store student details, address, contact numbers (with validation), optional exam/course preparation tags, masked ID proof details, monthly fees, and renewal due dates. Record cash/UPI payments with receipts, track overdue accounts, and export clean CSV reports anytime.</p>
+          <ul class="bullet-list">
+            <li>Validated student profiles, exam tags &amp; masked ID proof details</li>
+            <li>Cash / UPI fee recording with instant receipts &amp; due dates</li>
+            <li>Overdue tracking &amp; one-click CSV data exports</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">3. Walk-In Enquiry CRM</h3>
+          <p class="card-desc">Log visitors alongside a live preview of vacant seats, set follow-up dates, send WhatsApp updates in one click, and convert enquiries directly into admissions.</p>
+          <ul class="bullet-list">
+            <li>Visitor capture with real-time vacant seat availability preview</li>
+            <li>Scheduled follow-up dates &amp; 1-click WhatsApp updates</li>
+            <li>Instant 1-click conversion from enquiry to active student</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">4. Frictionless Student Onboarding &amp; Logins</h3>
+          <p class="card-desc">No personal email inbox required—create student accounts with auto-generated Login IDs and temporary passwords, share them individually or in bulk via WhatsApp, and let students securely set their own password on first login.</p>
+          <ul class="bullet-list">
+            <li>Zero email required — auto-generated Login IDs</li>
+            <li>Individual or bulk WhatsApp credential sharing &amp; copy</li>
+            <li>Mandatory password update on first student sign-in</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">5. Installable Student PWA with GPS Attendance</h3>
+          <p class="card-desc">Students install the web app on their phone and check in/out inside the library. Location distance is verified server-side against the library's configured GPS coordinates and radius—with a manual desk fallback for admins.</p>
+          <ul class="bullet-list">
+            <li>Installable mobile web app (PWA) for Android &amp; iOS</li>
+            <li>Server-side GPS coordinate &amp; radius validation</li>
+            <li>Manual desk attendance fallback for library admins</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">6. Announcements &amp; Manual Reminders</h3>
+          <p class="card-desc">Broadcast notices directly to student dashboards and copy/send quick WhatsApp attendance reminders from one place.</p>
+          <ul class="bullet-list">
+            <li>Instant notice broadcasts to student portals</li>
+            <li>Quick copy &amp; WhatsApp attendance reminder templates</li>
+            <li>Centralized front-desk communication workflow</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">7. Halls, Seat Generator &amp; Staff Roles</h3>
+          <p class="card-desc">Generate numbered seats per hall in seconds, safely add or remove seats as your capacity grows, and create separate accounts for owners and reception staff.</p>
+          <ul class="bullet-list">
+            <li>Bulk numbered seat generator per hall in seconds</li>
+            <li>Safe seat expansion or removal as capacity scales</li>
+            <li>Role-based accounts for library owners &amp; reception desk</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">8. True Multi-Tenant SaaS Architecture</h3>
+          <p class="card-desc">A dedicated Super Admin panel lets you onboard new libraries, assign seat-limit plans, suspend/activate tenants, and keep every library's data strictly isolated with Firebase Auth custom claims and Firestore security rules.</p>
+          <ul class="bullet-list">
+            <li>Super Admin dashboard to onboard &amp; manage tenant libraries</li>
+            <li>Configurable seat-limit plans &amp; tenant active/suspend controls</li>
+            <li>Strict data isolation via Firebase custom claims &amp; Firestore rules</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Built With & Technical Specifications Sheet -->
+  <section class="section" style="background-color: #FFFFFF;">
+    <div class="container container-narrow">
+      <div class="section-header">
+        <h2 class="section-title">Built With &amp; Technical Specifications</h2>
+        <p class="section-desc">Modern, scalable SaaS stack engineered for speed, security, and strict tenant isolation.</p>
+        <div class="tech-stack-row">
+          <span class="tech-pill">Next.js (TypeScript)</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Firebase Auth</span>
+          <span class="tech-pill">Cloud Firestore</span>
+          <span class="tech-pill">Firebase Admin SDK</span>
+          <span class="tech-pill">Progressive Web App (PWA)</span>
+        </div>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-row">
+          <span class="spec-name">Frontend &amp; UI</span>
+          <span class="spec-val">Next.js (TypeScript) &amp; Tailwind CSS</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Backend, Auth &amp; Database</span>
+          <span class="spec-val">Firebase Auth, Cloud Firestore &amp; Firebase Admin SDK</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Multi-Tenancy &amp; Isolation</span>
+          <span class="spec-val">Super Admin Panel, Seat-Limit Plans, Custom Claims &amp; Firestore Security Rules</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Student Attendance App</span>
+          <span class="spec-val">Installable Mobile PWA with Server-Side GPS Radius Check + Admin Desk Fallback</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Payments &amp; Reporting</span>
+          <span class="spec-val">Cash &amp; UPI Fee Logs, Receipts, Overdue Tracking &amp; CSV Export</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">How SeatFlow Works for Your Library</h2>
+        <p class="section-desc">From hall setup to daily student check-ins — live in minutes.</p>
+      </div>
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="how-step-num">1</div>
+          <h3 class="how-step-title">Generate Halls &amp; Live Seat Map</h3>
+          <p class="how-step-desc">Create AC and Non-AC halls, auto-generate numbered seats in seconds, set your library GPS coordinates and radius, and invite reception staff.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step-num">2</div>
+          <h3 class="how-step-title">Convert Enquiries &amp; Assign Seats</h3>
+          <p class="how-step-desc">Check live vacant seats during walk-in visits, convert enquiries in 1 click, record Cash/UPI fee payments, and share student Login IDs on WhatsApp.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step-num">3</div>
+          <h3 class="how-step-title">Track GPS Attendance &amp; Renewals</h3>
+          <p class="how-step-desc">Students install the PWA to check in/out inside the library radius while admins monitor expiring fees, broadcast notices, and export CSV reports.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-faq" id="faq">
+    <div class="container container-narrow">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">Common questions from study library owners and SaaS operators about SeatFlow.</p>
+      </div>
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is SeatFlow Library Management System?","acceptedAnswer":{"@type":"Answer","text":"SeatFlow is a cloud-based, multi-tenant Library Management System (SaaS) built specifically for modern self-study libraries and reading rooms. It provides a real-time visual seat map, walk-in enquiry CRM, student login onboarding, fee tracking, and an installable student PWA with GPS-verified attendance."}},{"@type":"Question","name":"How does GPS-verified attendance work without biometric hardware?","acceptedAnswer":{"@type":"Answer","text":"Students install the SeatFlow Progressive Web App (PWA) on their phone and check in or out inside the library. Location distance is verified server-side against the library's configured GPS coordinates and radius, with a manual desk fallback available for library admins."}},{"@type":"Question","name":"Do students need an email address to log in?","acceptedAnswer":{"@type":"Answer","text":"No personal email inbox is required. Library staff create student accounts with auto-generated Login IDs and temporary passwords, share them individually or in bulk via WhatsApp, and students set their own password on first login."}},{"@type":"Question","name":"Can SeatFlow manage multiple study libraries from one account?","acceptedAnswer":{"@type":"Answer","text":"Yes. SeatFlow features a true multi-tenant SaaS architecture with a dedicated Super Admin panel to onboard multiple libraries, assign seat-limit plans, suspend or activate tenants, and isolate every library's data using Firebase Auth custom claims and Firestore security rules."}},{"@type":"Question","name":"How can I get a demo of SeatFlow for my study library?","acceptedAnswer":{"@type":"Answer","text":"Call or WhatsApp Argun Software Solutions at +91 91892 28915 or submit the demo request form on this page to schedule a live walkthrough."}}]}</script>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What is SeatFlow Library Management System?
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">SeatFlow is a cloud-based, multi-tenant Library Management System (SaaS) built specifically for modern self-study libraries and reading rooms. It provides a real-time visual seat map, walk-in enquiry CRM, student login onboarding, fee tracking, and an installable student PWA with GPS-verified attendance.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How does GPS-verified attendance work without biometric hardware?
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">Students install the SeatFlow mobile web app (PWA) on their phone and check in/out inside the library. Location distance is verified server-side against the library's configured GPS coordinates and radius—with a manual desk fallback for admins.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do students need a personal email address to log in?
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">No personal email inbox is required. You can create student accounts with auto-generated Login IDs and temporary passwords, copy or share them individually or in bulk via WhatsApp, and let students securely set their own password on first login.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can SeatFlow manage multiple libraries on one SaaS platform?
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">Yes. SeatFlow includes a dedicated Super Admin panel to onboard new libraries, assign seat-limit plans, suspend/activate tenants, and keep every library's data strictly isolated with Firebase Auth custom claims and Firestore security rules.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How can I book a live demo of SeatFlow?
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">Call or WhatsApp us at <strong>+91 91892 28915</strong> or fill the form below. Our team will walk you through the visual seat map, student PWA, and Super Admin SaaS panel.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  <section class="section section-related">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Also Explore These Products</h2>
+        <p class="section-desc">Other business software by Argun Software Solutions.</p>
+      </div>
+      <div class="related-grid">
+        <a href="billing-software.html" class="related-card">
+          <div class="related-card-title">Argun Billing Software</div>
+          <div class="related-card-desc">AI-powered GST billing, built-in AI accountant, inventory, and khata book.</div>
+          <div class="related-card-link">View Product →</div>
+        </a>
+        <a href="loan-management-system.html" class="related-card">
+          <div class="related-card-title">Argun Loan Management System</div>
+          <div class="related-card-desc">Loan, EMI, and collection software for money lenders and NBFCs.</div>
+          <div class="related-card-link">View Product →</div>
+        </a>
+        <a href="ca-firm-management-system.html" class="related-card">
+          <div class="related-card-title">Argun CA Firm Management System</div>
+          <div class="related-card-desc">Client management, task tracking, compliance, and billing for CA practices.</div>
+          <div class="related-card-link">View Product →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Booking Section -->
+  <section class="section" style="background-color: #FFFFFF;" id="contact-section">
+    <div class="container">
+      <div class="grid grid-contact">
+        
+        <!-- Info -->
+        <div class="contact-info">
+          <h2 class="section-title">Request a Live SeatFlow Demo</h2>
+          <p class="section-desc">Get in touch with our team to onboard your study library or launch your multi-tenant library SaaS.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Phone / WhatsApp</span>
+              <a href="tel:9189228915" class="contact-value-phone">+91 91892 28915</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Gopalganj Offices (2 Locations)</span>
+              <div style="margin-top: 0.35rem; display: flex; flex-direction: column; gap: 0.75rem;">
+                <div>
+                  <strong style="font-size: 0.8125rem; color: #0B1F44; display: block;">Office 1 (Headquarters):</strong>
+                  <p class="contact-value-address" style="margin-top: 0.125rem;">
+                    Rajhwahi Colony, Between Arya Petroleum Pump &amp; Lakhpatiya More, Ward 7, Gopalganj, Bihar – 841428
+                  </p>
+                  <a href="https://maps.app.goo.gl/pw2kwPXe3peKbUfV6" target="_blank" rel="noopener noreferrer" class="whatsapp-link" style="display: inline-flex; align-items: center; gap: 0.375rem; margin-top: 0.25rem;">
+                    📍 Get Directions on Google Maps →
+                  </a>
+                </div>
+                <div style="border-top: 1px dashed #E2E8F0; padding-top: 0.625rem;">
+                  <strong style="font-size: 0.8125rem; color: #0B1F44; display: block;">Office 2 (Banjari Road Office):</strong>
+                  <p class="contact-value-address" style="margin-top: 0.125rem;">
+                    CA Rajnish Kumar Office, First Floor, Nagina Bhawan, Banjari Rd, Police Line, Ward Number 13, Gopalganj, Bihar – 841428
+                  </p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Nagina+Bhawan,+Banjari+Rd,+Police+Line,+Ward+Number+13,+Gopalganj,+Bihar+841428" target="_blank" rel="noopener noreferrer" class="whatsapp-link" style="display: inline-flex; align-items: center; gap: 0.375rem; margin-top: 0.25rem;">
+                    📍 Locate on Google Maps →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-card">
+          <div id="form-feedback" class="form-feedback hidden">
+            <h3 class="feedback-title">Demo Request Received</h3>
+            <p class="feedback-desc">Our software specialist will contact you shortly to schedule your SeatFlow demo.</p>
+            <button id="reset-form-btn" class="btn-text">Submit another request</button>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name *</label>
+              <input type="text" id="name" required class="form-input" placeholder="e.g. Amit Kumar">
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Mobile Number (WhatsApp) *</label>
+              <input type="tel" id="phone" required class="form-input" placeholder="e.g. 9876543210">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Library Name / Seat Capacity</label>
+              <input type="text" id="message" class="form-input" placeholder="e.g. Target Self-Study Library (120 Seats)">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Book Free Live Demo</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <div class="footer-brand">
+          <a href="index.html" class="logo-link flex items-center" aria-label="Argun Software Solutions">
+            <img src="argun-logo-white.png" alt="Argun Software Solutions" width="170" height="40" class="brand-logo-footer">
+          </a>
+          <p class="footer-desc">
+            SeatFlow Library Management System is a product of Argun Software Solutions, Gopalganj, Bihar.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="footer-heading">Software Products</div>
+          <a href="library-management-system.html">Library Management System (SeatFlow)</a>
+          <a href="billing-software.html">GST Billing Software</a>
+          <a href="garage-management-software.html">Garage Management Software</a>
+          <a href="loan-management-system.html">Loan Management System</a>
+          <a href="ca-firm-management-system.html">CA Firm Management System</a>
+        </div>
+
+        <div class="footer-contact">
+          <div class="footer-heading">Contact &amp; Social</div>
+          <p>Phone: <a href="tel:9189228915">+91 91892 28915</a></p>
+          <p>Email: <a href="mailto:argunsoftwaresolution@gmail.com">argunsoftwaresolution@gmail.com</a></p>
+          <p>Office 1 (HQ): <a href="https://maps.app.goo.gl/pw2kwPXe3peKbUfV6" target="_blank" rel="noopener noreferrer">Rajhwahi Colony, Gopalganj, Bihar – 841428</a></p>
+          <p>Office 2: <a href="https://www.google.com/maps/search/?api=1&query=Nagina+Bhawan,+Banjari+Rd,+Police+Line,+Ward+Number+13,+Gopalganj,+Bihar+841428" target="_blank" rel="noopener noreferrer">CA Rajnish Kumar Office, 1st Floor, Nagina Bhawan, Banjari Rd, Police Line, Ward 13, Gopalganj – 841428</a></p>
+          <div class="footer-social-links">
+            <a href="https://maps.app.goo.gl/pw2kwPXe3peKbUfV6" target="_blank" rel="noopener noreferrer" class="social-icon-btn maps" aria-label="Google Maps Directions" title="Get Directions on Google Maps">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </a>
+            <a href="https://youtube.com/@argunsoftware?si=oOKnpo4390Ulo7r4" target="_blank" rel="noopener noreferrer" class="social-icon-btn youtube" aria-label="YouTube Channel">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/argunsoftware?igsh=Z3NxMG5yejR0YmR3" target="_blank" rel="noopener noreferrer" class="social-icon-btn instagram" aria-label="Instagram Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Argun Software Solutions. All rights reserved.</div>
+        <div>SeatFlow — Multi-Tenant Library Management System India</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Action Buttons: Direct Call & WhatsApp -->
+  <div class="argun-floating-container" id="quick-contact" style="position: fixed; bottom: 24px; right: 24px; z-index: 999999; display: flex; flex-direction: column; gap: 12px; align-items: center;">
+    <!-- Direct Call Button -->
+    <a href="tel:9189228915" class="argun-float-btn argun-float-call" aria-label="Call +91 91892 28915" title="Call: +91 91892 28915" style="display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: #1E63D6; box-shadow: 0 4px 16px rgba(30, 99, 214, 0.45); text-decoration: none;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </a>
+
+    <!-- Direct WhatsApp Button -->
+    <a href="https://wa.me/919189228915?text=Hi%20Argun%20Software%20Solutions,%20I%20would%20like%20to%20inquire%20about%20your%20software%20and%20services." 
+       target="_blank" rel="noopener noreferrer" class="argun-float-btn argun-float-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp" style="display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 50%; background: #25D366; box-shadow: 0 4px 18px rgba(37, 211, 102, 0.45); text-decoration: none;">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js?v=2.0"></script>
+</body>
+</html>
