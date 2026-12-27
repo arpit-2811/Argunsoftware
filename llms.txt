@@ -152,6 +152,13 @@
 - **Architecture & Implementation**: Engineered a lightweight, bilingual web architecture with real-time Hindi/English language toggling, structured corporate governance directories, legal/MCA compliance badges (CIN, GSTIN, PAN), 7-step execution process showcase, direct WhatsApp inquiry routing, and edge cloud CDN deployment.
 - **Measurable Outcome**: Established 24/7 verifiable corporate digital credentials for tender evaluation boards, government authorities, and infrastructure developers across Bihar and Eastern India.
 
+### Case Study 10: Prathham Library (Gopalganj, Bihar)
+- **Live Production URL**: https://prathhamlibrary.in/
+- **Sector**: Self-Study Library & Reading Room (A unit of The Scholars Academy)
+- **Client Problem**: Needed a dedicated digital presence near Police Line, Banjari Road in Gopalganj so students could preview individual study cabins, personal cabin lights, charging sockets, numbered lockers, AC hall facilities, and seasonal seat offers before visiting.
+- **Architecture & Implementation**: Built a mobile-first library web platform showcasing 9 structured facility highlights, an interactive full-screen photographic hall tour, local FAQ & Geo-SEO metadata (`IN-BR`, Gopalganj), and 1-tap Call/WhatsApp seat enquiry routing.
+- **Measurable Outcome**: Enabled 24/7 online facility discovery, virtual photo walkthroughs, and direct WhatsApp & call admission enquiries for self-study students across Gopalganj.
+
 ---
 
 ## Regional On-Site Deployment & Support Coverage (17 Districts Served from Gopalganj HQ)

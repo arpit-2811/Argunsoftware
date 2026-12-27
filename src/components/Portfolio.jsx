@@ -65,6 +65,22 @@ export const portfolioProjects = [
     location: 'Kolkata, West Bengal',
     description: 'High-impact digital marketing, creative media, and brand agency web platform built with modern Next.js architecture, interactive UI animations, SEO optimization, and high-speed cloud hosting.',
     deliverables: ['Web Development', 'Cloud Deployment', 'Agency SEO', 'Interactive UI/UX']
+  },
+  {
+    title: 'Chandtara Infra Pvt Ltd',
+    url: 'https://chandtarainfrapvtltd.in/',
+    category: 'Infrastructure • Civil Engineering',
+    location: 'Gopalganj, Bihar',
+    description: 'Authoritative bilingual (Hindi & English) corporate web platform presenting statutory MCA incorporation (CIN, GSTIN), 9+ civil & solar energy verticals, and governance directories for government tenders.',
+    deliverables: ['Bilingual Web Architecture', 'Corporate Compliance Hub', 'Tender Enquiries', 'Edge Cloud CDN']
+  },
+  {
+    title: 'Prathham Library',
+    url: 'https://prathhamlibrary.in/',
+    category: 'Education • Self-Study Library',
+    location: 'Gopalganj, Bihar',
+    description: 'Mobile-first self-study library showcase for Prathham Library (a unit of The Scholars Academy) near Banjari Road, Gopalganj, featuring 9 structured facility modules, an interactive photo tour, local Geo-SEO, and 1-tap Call/WhatsApp enquiry routing.',
+    deliverables: ['Study Library Web Portal', 'Interactive Photo Tour', 'WhatsApp Enquiry Flow', 'Local Gopalganj SEO']
   }
 ];
 
